@@ -1,0 +1,14 @@
+{
+  "name": "FocusFlow Planner",
+  "short_name": "FocusFlow",
+  "description": "Offline task manager and year calendar with smart reminders and workload analysis.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
